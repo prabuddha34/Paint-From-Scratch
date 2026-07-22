@@ -6,11 +6,15 @@ A lightweight desktop paint application built using **C++** and **Qt Widgets**. 
 
 ## 📸 Preview
 
-> *(Add screenshots here once the project is complete.)*
 
-| Main Window | Drawing |
-|-------------|---------|
-| ![](screenshots/main.png) | ![](screenshots/drawing.png) |
+
+https://github.com/user-attachments/assets/b2114010-b7a1-460a-a67b-c46a7717a250
+
+
+
+
+
+
 
 ---
 
